@@ -1,20 +1,22 @@
-# 💫 About Me:
-Currently working on client-side of no-code solutions that help businesses run smoother <br>&<br>Mentoring aspiring devs and helping them break into the front-end scene
+### Bahar Dehghani — Senior Product Engineer
 
+I design & build complex SaaS product interfaces — form/app editors, dashboards, data tables — and the design systems behind them. 6+ years with React, Next.js, and TypeScript, owning features from discovery and design to release.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bahar-dehghani-97270a166) 
+#### ✨ What I craft
 
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) 
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=curlybom&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=curlybom&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+- Complex form and editor experiences for non-technical users
+- Design systems: reusable components, theming, Storybook
+- Performance: code-splitting, lazy loading, rendering optimisation
+- Testing
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=curlybom&limit=5&theme=dark&combine_all_yearly_contributions=true)
+#### 🪄 Tools of the trade
+
+React · Next.js · TypeScript · Vite · Storybook · Jest · Tailwind CSS · MUI · Git
+
+#### 📚 Currently exploring
+
+Backend fundamentals with Python/Django.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=curlybom&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/bahar-dehghani-97270a166/)
